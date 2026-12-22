@@ -294,6 +294,18 @@ extension JumioMobileSDK {
             customTheme.scanView.shutter = Jumio.Theme.Value(UIColor(hexString: scanViewShutter))
         }
 
+        if let scanViewLoadingbarForeground = customizations["scanViewLoadingbarForeground"] as? [String: String?], let light = scanViewLoadingbarForeground["light"] as? String, let dark = scanViewLoadingbarForeground["dark"] as? String {
+            customTheme.scanView.loadingbarForeground = Jumio.Theme.Value(light: UIColor(hexString: light), dark: UIColor(hexString: dark))
+        } else if let scanViewLoadingbarForeground = customizations["scanViewLoadingbarForeground"] as? String {
+            customTheme.scanView.loadingbarForeground = Jumio.Theme.Value(UIColor(hexString: scanViewLoadingbarForeground))
+        }
+
+        if let scanViewLoadingbarBackground = customizations["scanViewLoadingbarBackground"] as? [String: String?], let light = scanViewLoadingbarBackground["light"] as? String, let dark = scanViewLoadingbarBackground["dark"] as? String {
+            customTheme.scanView.loadingbarBackground = Jumio.Theme.Value(light: UIColor(hexString: light), dark: UIColor(hexString: dark))
+        } else if let scanViewLoadingbarBackground = customizations["scanViewLoadingbarBackground"] as? String {
+            customTheme.scanView.loadingbarBackground = Jumio.Theme.Value(UIColor(hexString: scanViewLoadingbarBackground))
+        }
+
         // Search Bubble
         if let searchBubbleBackground = customizations["searchBubbleBackground"] as? [String: String?], let light = searchBubbleBackground["light"] as? String, let dark = searchBubbleBackground["dark"] as? String {
             customTheme.searchBubble.background = Jumio.Theme.Value(light: UIColor(hexString: light), dark: UIColor(hexString: dark))

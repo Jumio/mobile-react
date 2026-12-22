@@ -22,6 +22,20 @@ Pod::Spec.new do |s|
       'OTHER_SWIFT_FLAGS' => '-no-verify-emitted-module-interface',
   }
 
+  # The SDK loads Default UI, Liveness and NFC dynamically at runtime, so nothing autolinks them.
+  # Link them into the app explicitly, otherwise they are embedded but never loaded
+  # (e.g. defaultUINotAvailable).
+  s.user_target_xcconfig = {
+      'OTHER_LDFLAGS' => '$(inherited) -framework JumioDefaultUI -framework JumioLiveness -framework JumioNFC',
+  }
+
   s.dependency "React-Core"
-  s.dependency "Jumio", "~> 4.19.0"
+
+  spm_dependency(s,
+    url: "https://github.com/Jumio/mobile-sdk-ios.git",
+    requirement: { kind: "upToNextMinorVersion", minimumVersion: "4.20.0" },
+    products: ["Jumio", "JumioDefaultUI", "JumioLiveness", "JumioNFC", "JumioLocalization"],
+    # JumioLivenessClient is a transitive binary target of JumioLiveness (not a product), but it must be embedded too
+    embed_frameworks: ["Jumio", "JumioDefaultUI", "JumioLiveness", "JumioLivenessClient", "JumioNFC"]
+  )
 end

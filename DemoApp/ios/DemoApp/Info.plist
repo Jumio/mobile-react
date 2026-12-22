@@ -47,7 +47,7 @@
 	<key>NSCameraUsageDescription</key>
 	<string>This will allow to take photos of your credentials.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>This will allow to determine your location as part of the identity verification.</string>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>

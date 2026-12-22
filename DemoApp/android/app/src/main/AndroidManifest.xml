@@ -4,6 +4,11 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" />
+    <!-- Location collection (requested at runtime; the user may grant only the approximate location) -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- Required by the Default UI location button on Android 17 and later -->
+    <uses-permission android:name="android.permission.USE_LOCATION_BUTTON" />
 
     <application
         android:name=".MainApplication"

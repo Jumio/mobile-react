@@ -44,6 +44,8 @@
 <!--        <item name="jumio_circle_item_foreground">#E0E011</item>-->
 <!--        <item name="jumio_doc_type_icon_foreground">#E0E011</item>-->
 
+<!--        <item name="jumio_terms_of_use_foreground">#E01164</item>-->
+
 <!--        <item name="jumio_selection_icon_foreground">#123cff</item>-->
 
 <!--        <item name="jumio_search_bubble_background">#AC3D9A</item>-->
@@ -58,6 +60,9 @@
 <!--        <item name="jumio_scanview_shutter_pressed">#E0E011</item>-->
 <!--        <item name="jumio_scanview_shutter_dark">#AC3D9A</item>-->
 <!--        <item name="jumio_scanview_shutter_dark_pressed">#E0E011</item>-->
+
+<!--        <item name="jumio_scanview_loadingbar_foreground">#AC3D9A</item>-->
+<!--        <item name="jumio_scanview_loadingbar_background">#123cff</item>-->
 
 <!--        <item name="jumio_loading_circle_plain">#FFCA28</item>-->
 <!--        <item name="jumio_loading_circle_gradient_start">#04A7F3</item>-->
@@ -87,7 +92,7 @@
 
 <!--        &lt;!&ndash; scan-overlay, nfc colors &ndash;&gt;-->
 <!--        <item name="jumio_overlay_customization">@style/CustomOverlay</item>-->
-<!--        <item name="nfc_customization">@style/CustomNfc</item>-->
+<!--        <item name="jumio_nfc_customization">@style/CustomNfc</item>-->
 <!--    </style>-->
 
 <!--    <style name="CustomOverlay" parent="Jumio.Overlay.Customization">-->
@@ -99,9 +104,12 @@
 <!--        <item name="jumio_scanOverlay_livenessStroke">#EDED3B</item>-->
 <!--        <item name="jumio_scanOverlay_livenessStrokeAnimation">#FF5722</item>-->
 <!--        <item name="jumio_scanOverlay_livenessStrokeAnimationCompleted">#C31322</item>-->
+
+<!--        <item name="jumio_id_aligned_stroke">#03A9F4</item>-->
+<!--        <item name="jumio_id_unaligned_stroke">#673AB7</item>-->
 <!--    </style>-->
 
-<!--    <style name="CustomNfc" parent="Nfc.Customization">-->
+<!--    <style name="CustomNfc" parent="Jumio.Nfc.Customization">-->
 <!--        <item name="jumio_nfc_passport_cover">#3032b4</item>-->
 <!--        <item name="jumio_nfc_passport_page_dark">#0558ff</item>-->
 <!--        <item name="jumio_nfc_passport_page_light">#31bce1</item>-->

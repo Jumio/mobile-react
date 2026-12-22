@@ -1,7 +1,7 @@
 # Plugin for React Native
 Official Jumio Mobile SDK plugin for React Native
 
-This plugin is compatible with version 4.19.1 of the Jumio Android SDK and 4.19.0 of the Jumio iOS SDK.  
+This plugin is compatible with version 4.20.0 of the Jumio Android SDK and 4.20.0 of the Jumio iOS SDK.  
 If you have questions, please reach out to your Account Manager or contact [Jumio Support](#support).
 
 # Table of Contents
@@ -28,7 +28,7 @@ If you have questions, please reach out to your Account Manager or contact [Jumi
 - [Support](#support)
 
 ## Compatibility
-We only ensure compatibility with a minimum React Native version of 0.87.1
+We only ensure compatibility with a minimum React Native version of 0.89.1
 
 ## Setup
 Create React Native project and add the Jumio Mobile SDK module to it.
@@ -36,7 +36,7 @@ Create React Native project and add the Jumio Mobile SDK module to it.
 ```sh
 react-native init MyProject
 cd MyProject
-npm install --save https://github.com/Jumio/mobile-react.git#v4.19.1
+npm install --save https://github.com/Jumio/mobile-react.git#v4.20.0
 cd ios && pod install
 ```
 
@@ -44,7 +44,9 @@ cd ios && pod install
 
 ### iOS
 1. Add the "**NSCameraUsageDescription**"-key to your Info.plist file.
-2. Your app's deployment target must be at least iOS 13.0
+2. Add the "**NSLocationWhenInUseUsageDescription**"-key with a meaningful description to your Info.plist file if your workflow collects the device location.
+3. Your app's deployment target must be at least iOS 15.0
+4. The Jumio iOS SDK is no longer published to CocoaPods (4.19.0 was the last version available there). The plugin's podspec adds it through **Swift Package Manager** (`https://github.com/Jumio/mobile-sdk-ios.git`, products `Jumio`, `JumioDefaultUI`, `JumioLiveness`, `JumioNFC`, `JumioLocalization`) using React Native's `spm_dependency`.
 
 #### NFC
 
@@ -55,7 +57,7 @@ Check out the [NFC setup guide](https://github.com/Jumio/mobile-sdk-ios/blob/mas
 Check out the [Digital Identity setup guide](https://github.com/Jumio/mobile-sdk-ios/blob/master/docs/integration_guide.md#digital-identity-setup).
 
 #### Device Risk
-To include Jumio's Device Risk functionality, you need to add `pod Jumio/DeviceRisk` to your Podfile.
+Device Risk is no longer added through a pod or package. It is now set up through the Jumio API together with the Iovation SDK. Please follow the [Risk Signal: Device Risk](https://github.com/Jumio/mobile-sdk-ios/blob/master/docs/integration_guide.md#risk-signal-device-risk) section of the iOS integration guide.
 
 ### Android
 __AndroidManifest__    
@@ -91,23 +93,32 @@ android {
 ```
 
 __Upgrade Gradle build tools__    
-The plugin requires at least version 8.10.1 of the Android build tools. This transitively requires and upgrade of the Gradle wrapper to version 8.11.1 and an update to Java 17.
+The plugin uses the Jumio Default UI, which requires at least version 9.1.0 of the Android Gradle plugin, Gradle 9.3.1 or higher (required by the Android Gradle plugin) and compile SDK 37 or higher. This also requires Java 17.
 
-Upgrade build tools version to 8.10.1 in android/build.gradle:
+Upgrade the Android Gradle plugin to 9.1.0 in android/build.gradle:
 
 ```groovy
 buildscript {
   ...
   dependencies {
     ...
-    classpath 'com.android.tools.build:gradle:8.10.1'
+    classpath 'com.android.tools.build:gradle:9.1.0'
   }
 }
 ```
 
 If necessary, modify the Gradle Wrapper version in android/gradle.wrapper/gradle-wrapper.properties:
 ```
-distributionUrl=https\://services.gradle.org/distributions/gradle-8.11.1-bin.zip
+distributionUrl=https\://services.gradle.org/distributions/gradle-9.3.1-bin.zip
+```
+
+__Location permissions__    
+If your workflow collects the device location, declare the location permissions in your `AndroidManifest.xml`. They are requested at runtime and the user may grant only the approximate location. `USE_LOCATION_BUTTON` is needed by the Default UI on Android 17 and later.
+
+```xml
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.USE_LOCATION_BUTTON" />
 ```
 
 __Repository__    
@@ -130,7 +141,7 @@ exclusiveContent {
 For information on Android Proguard Rules concerning the Jumio SDK, please refer to our [Android guides](https://github.com/Jumio/mobile-sdk-android#proguard).
 
 #### Jetifier and BouncyCastle (NFC)
-If Jetifier is enabled (`android.enableJetifier=true` in your `gradle.properties`), builds using the NFC module will fail because BouncyCastle `bcprov-jdk18on:1.83` ships Java 25 bytecode that Jetifier cannot scan. Add BouncyCastle to the Jetifier ignorelist in your `gradle.properties`:
+If Jetifier is enabled (`android.enableJetifier=true` in your `gradle.properties`), builds using the NFC module will fail because BouncyCastle `bcprov-jdk18on:1.86` ships Java 25 bytecode that Jetifier cannot scan. Add BouncyCastle to the Jetifier ignorelist in your `gradle.properties`:
 
 ```
 android.jetifier.ignorelist=bcprov-jdk18on
@@ -160,7 +171,7 @@ JumioMobileSDK.initialize(<AUTHORIZATION_TOKEN>, <DATACENTER>);
 ```
 
 Datacenter can either be **US**, **EU** or **SG**.
-For more information about how to obtain an `AUTHORIZATION_TOKEN`, please refer to our [API Guide](https://jumio.github.io/kyx/integration-guide.html).
+For more information about how to obtain an `AUTHORIZATION_TOKEN`, please refer to our [API Guide](https://documentation.jumio.ai/docs/developer-resources/API/CreateUpdateAccounts/creating-and-updating-accounts).
 
 As soon as the SDK is initialized, the SDK is started by the following call.
 
@@ -263,6 +274,8 @@ You can pass the following customization options to the [`setupCustomizations()`
 | scanViewTooltipBackground                       |
 | scanViewForeground                              |
 | scanViewShutter                                 |
+| scanViewLoadingbarForeground                    |
+| scanViewLoadingbarBackground                    |
 | searchBubbleBackground                          |
 | searchBubbleForeground                          |
 | searchBubbleOutline                             |
@@ -310,10 +323,10 @@ JumioMobileSDK.setupCustomizations({
 ```
 
 ## Configuration
-For more information about how to set specific SDK parameters (callbackUrl, userReference, country, ...), please refer to our [API Guide](https://jumio.github.io/kyx/integration-guide.html#request-body).
+For more information about how to set specific SDK parameters (callbackUrl, userReference, country, ...), please refer to our [API Guide](https://documentation.jumio.ai/docs/developer-resources/API/CreateUpdateAccounts/creating-and-updating-accounts).
 
 ## Callbacks
-In oder to get information about result fields, Retrieval API, Delete API, global settings and more, please read our [page with server related information](https://jumio.github.io/kyx/integration-guide.html#callback).
+In oder to get information about result fields, Retrieval API, Delete API, global settings and more, please read our [Callback guide](https://documentation.jumio.ai/docs/developer-resources/callback).
 
 ## Result Objects
 The JSON object with all the extracted data that is returned for the specific products is described in the following subchapters:
@@ -462,12 +475,11 @@ Also make sure that [Flipper](https://fbflipper.com/) is disabled for your proje
 Please also refer to the [Podfile](DemoApp/ios/Podfile) of our sample application for further details.
 
 ### iOS Localization
-After installing Cocoapods, please localize your iOS application using the languages provided at the following path:   
-`ios -> Pods -> Jumio -> Localization -> xx.lproj`
+After resolving the Swift packages, please localize your iOS application using the languages provided by the `JumioLocalization` product of the Jumio Swift package (Xcode: Package Dependencies -> mobile-sdk-ios -> Localization -> xx.lproj). Add your supported languages in the Info.plist under the `CFBundleLocalizations` key.
 
 ![Localization](images/RN_localization.gif)
 
-Make sure your `Podfile` is up to date and that new pod versions are installed properly so your `Localizable` files include new strings.
+Make sure the Jumio package is resolved to the latest version so your `Localizable` files include new strings.
 For more information, please refer to our [Changelog](https://github.com/Jumio/mobile-sdk-ios/blob/master/docs/changelog.md) and [Transition Guide](https://github.com/Jumio/mobile-sdk-ios/blob/master/docs/transition_guide.md).
 
 # Support

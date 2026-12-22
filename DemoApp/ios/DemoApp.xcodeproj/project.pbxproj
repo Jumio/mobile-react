@@ -12,7 +12,6 @@
 		2F315C8E2DBA256200B1F3CD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F315C8D2DBA256200B1F3CD /* AppDelegate.swift */; };
 		606A0FA1873CD734B251BA58 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CD6717C9E7912D348F5833 /* SceneDelegate.swift */; };
 		76A9FCE325AC61AA006D0C6D /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A9FCE225AC61AA006D0C6D /* File.swift */; };
-		771174512BA47828007625CC /* Localizable-Jumio.strings in Resources */ = {isa = PBXBuildFile; fileRef = 771173DF2BA4765C007625CC /* Localizable-Jumio.strings */; };
 		96673C9922662D4200EE3C95 /* JavaScriptCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 96673C6B22662D4200EE3C95 /* JavaScriptCore.framework */; };
 		AE9277DC80FF9B8DEF5A6D9C /* Pods_DemoApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 724552B7E692C314E2459BF6 /* Pods_DemoApp.framework */; };
 		E97403D081ACF392912440DF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 880F946A519C3502022A10DE /* PrivacyInfo.xcprivacy */; };
@@ -302,45 +301,6 @@
 		724552B7E692C314E2459BF6 /* Pods_DemoApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DemoApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		76A9FCE125AC61A9006D0C6D /* DemoApp-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DemoApp-Bridging-Header.h"; sourceTree = "<group>"; };
 		76A9FCE225AC61AA006D0C6D /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
-		771173E02BA4765C007625CC /* af */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = af; path = "Pods/Jumio/Localization/af.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711742A2BA4769D007625CC /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = "Pods/Jumio/Localization/ar.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711742B2BA476AD007625CC /* bg */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = bg; path = "Pods/Jumio/Localization/bg.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711742D2BA476B9007625CC /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "Pods/Jumio/Localization/zh-Hans.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711742E2BA476C2007625CC /* zu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zu; path = "Pods/Jumio/Localization/zu.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711742F2BA476C6007625CC /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "Pods/Jumio/Localization/zh-Hant.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174302BA476CC007625CC /* hr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hr; path = "Pods/Jumio/Localization/hr.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174312BA476CF007625CC /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = "Pods/Jumio/Localization/cs.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174322BA476D1007625CC /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = da; path = "Pods/Jumio/Localization/da.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174332BA476D4007625CC /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = "Pods/Jumio/Localization/nl.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174342BA476D6007625CC /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "Pods/Jumio/Localization/en.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174352BA476D8007625CC /* et */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = et; path = "Pods/Jumio/Localization/et.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174362BA476DA007625CC /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = "Pods/Jumio/Localization/fi.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174372BA476DD007625CC /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = "Pods/Jumio/Localization/fr.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174382BA476DF007625CC /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = "Pods/Jumio/Localization/de.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174392BA476E1007625CC /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = "Pods/Jumio/Localization/el.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743A2BA476E3007625CC /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = "Pods/Jumio/Localization/hi.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743B2BA476E5007625CC /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = "Pods/Jumio/Localization/hu.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743C2BA476E7007625CC /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = "Pods/Jumio/Localization/id.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743D2BA476E9007625CC /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = "Pods/Jumio/Localization/it.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743E2BA476EB007625CC /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = "Pods/Jumio/Localization/ja.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711743F2BA476EE007625CC /* km */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = km; path = "Pods/Jumio/Localization/km.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174402BA476F1007625CC /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = "Pods/Jumio/Localization/ko.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174412BA476F3007625CC /* lv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lv; path = "Pods/Jumio/Localization/lv.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174422BA476F6007625CC /* lt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lt; path = "Pods/Jumio/Localization/lt.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174432BA476F8007625CC /* mt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = mt; path = "Pods/Jumio/Localization/mt.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174442BA476FB007625CC /* nb */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nb; path = "Pods/Jumio/Localization/nb.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174452BA476FE007625CC /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = "Pods/Jumio/Localization/pl.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174462BA47700007625CC /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Pods/Jumio/Localization/pt-BR.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174472BA47702007625CC /* pt-PT */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-PT"; path = "Pods/Jumio/Localization/pt-PT.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174482BA47705007625CC /* ro */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ro; path = "Pods/Jumio/Localization/ro.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174492BA47707007625CC /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = "Pods/Jumio/Localization/ru.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744A2BA47708007625CC /* sk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sk; path = "Pods/Jumio/Localization/sk.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744B2BA4770A007625CC /* sl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sl; path = "Pods/Jumio/Localization/sl.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744C2BA4770C007625CC /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = "Pods/Jumio/Localization/es.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744D2BA4770F007625CC /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = "Pods/Jumio/Localization/sv.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744E2BA47711007625CC /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = "Pods/Jumio/Localization/th.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		7711744F2BA47714007625CC /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = "Pods/Jumio/Localization/tr.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
-		771174502BA47716007625CC /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = "Pods/Jumio/Localization/vi.lproj/Localizable-Jumio.strings"; sourceTree = "<group>"; };
 		78C398B01ACF4ADC00677621 /* RCTLinking.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTLinking.xcodeproj; path = "../node_modules/react-native/Libraries/LinkingIOS/RCTLinking.xcodeproj"; sourceTree = "<group>"; };
 		832341B01AAA6A8300B99B32 /* RCTText.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTText.xcodeproj; path = "../node_modules/react-native/Libraries/Text/RCTText.xcodeproj"; sourceTree = "<group>"; };
 		880F946A519C3502022A10DE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = DemoApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -437,7 +397,6 @@
 			children = (
 				2F315C8D2DBA256200B1F3CD /* AppDelegate.swift */,
 				21CD6717C9E7912D348F5833 /* SceneDelegate.swift */,
-				771173DF2BA4765C007625CC /* Localizable-Jumio.strings */,
 				349266BC24F7D0380009839A /* DemoApp.entitlements */,
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
@@ -971,7 +930,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				771174512BA47828007625CC /* Localizable-Jumio.strings in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				13B07FBD1A68108700A75B9A /* LaunchScreen.xib in Resources */,
 				E97403D081ACF392912440DF /* PrivacyInfo.xcprivacy in Resources */,
@@ -1002,22 +960,12 @@
 			);
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-DemoApp/Pods-DemoApp-frameworks.sh",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Jumio/DefaultUI/JumioDefaultUI.framework/JumioDefaultUI",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Jumio/Jumio/Jumio.framework/Jumio",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Jumio/Liveness/JumioLiveness.framework/JumioLiveness",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Jumio/Liveness/JumioLivenessClient.framework/JumioLivenessClient",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Jumio/NFC/JumioNFC.framework/JumioNFC",
 				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
 				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
 				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermesvm.framework/hermesvm",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JumioDefaultUI.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Jumio.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JumioLiveness.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JumioLivenessClient.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JumioNFC.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermesvm.framework",
@@ -1094,52 +1042,6 @@
 			path = DemoApp;
 			sourceTree = "<group>";
 		};
-		771173DF2BA4765C007625CC /* Localizable-Jumio.strings */ = {
-			isa = PBXVariantGroup;
-			children = (
-				771173E02BA4765C007625CC /* af */,
-				7711742A2BA4769D007625CC /* ar */,
-				7711742B2BA476AD007625CC /* bg */,
-				7711742D2BA476B9007625CC /* zh-Hans */,
-				7711742E2BA476C2007625CC /* zu */,
-				7711742F2BA476C6007625CC /* zh-Hant */,
-				771174302BA476CC007625CC /* hr */,
-				771174312BA476CF007625CC /* cs */,
-				771174322BA476D1007625CC /* da */,
-				771174332BA476D4007625CC /* nl */,
-				771174342BA476D6007625CC /* en */,
-				771174352BA476D8007625CC /* et */,
-				771174362BA476DA007625CC /* fi */,
-				771174372BA476DD007625CC /* fr */,
-				771174382BA476DF007625CC /* de */,
-				771174392BA476E1007625CC /* el */,
-				7711743A2BA476E3007625CC /* hi */,
-				7711743B2BA476E5007625CC /* hu */,
-				7711743C2BA476E7007625CC /* id */,
-				7711743D2BA476E9007625CC /* it */,
-				7711743E2BA476EB007625CC /* ja */,
-				7711743F2BA476EE007625CC /* km */,
-				771174402BA476F1007625CC /* ko */,
-				771174412BA476F3007625CC /* lv */,
-				771174422BA476F6007625CC /* lt */,
-				771174432BA476F8007625CC /* mt */,
-				771174442BA476FB007625CC /* nb */,
-				771174452BA476FE007625CC /* pl */,
-				771174462BA47700007625CC /* pt-BR */,
-				771174472BA47702007625CC /* pt-PT */,
-				771174482BA47705007625CC /* ro */,
-				771174492BA47707007625CC /* ru */,
-				7711744A2BA47708007625CC /* sk */,
-				7711744B2BA4770A007625CC /* sl */,
-				7711744C2BA4770C007625CC /* es */,
-				7711744D2BA4770F007625CC /* sv */,
-				7711744E2BA47711007625CC /* th */,
-				7711744F2BA47714007625CC /* tr */,
-				771174502BA47716007625CC /* vi */,
-			);
-			name = "Localizable-Jumio.strings";
-			sourceTree = "<group>";
-		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
@@ -1157,7 +1059,7 @@
 				INFOPLIST_FILE = DemoApp/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 4.19.0;
+				MARKETING_VERSION = 4.20.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -1184,7 +1086,7 @@
 				INFOPLIST_FILE = DemoApp/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 4.19.0;
+				MARKETING_VERSION = 4.20.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
